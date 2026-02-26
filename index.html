@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Poorna HealthCare Needs</title>
+
+  <!-- External Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div id="cur"></div>
+  <div id="cur-ring"></div>
+
+  <!-- PAGE LOADER -->
+  <div id="loader">
+    <div class="loader-logo">Poorna Health<em>Care Needs</em></div>
+    <div class="loader-bar">
+      <div class="loader-bar-fill"></div>
+    </div>
+  </div>
+
+  <!-- MOBILE NAV DRAWER -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#home"    onclick="closeMobileNav()">Home</a>
+    <a href="#about"   onclick="closeMobileNav()">About</a>
+    <a href="#service" onclick="closeMobileNav()">Services</a>
+    <a href="#why"     onclick="closeMobileNav()">Why Us</a>
+    <a href="#contact" onclick="closeMobileNav()">Contact</a>
+    <span class="mobile-nav-contact">9666504422</span>
+  </div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <a href="#home" class="nav-logo">Poorna Health<em>Care Needs</em></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#service">Services</a></li>
+      <li><a href="#why">Why Us</a></li>
+    </ul>
+    <button class="btn-nav"
+      onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+      Contact Us
+    </button>
+    <button class="hamburger" id="hamburger"
+      onclick="toggleMobileNav()" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home">
+    <div class="hero-grid">
+      <div class="hero-grid-line"></div><div class="hero-grid-line"></div>
+      <div class="hero-grid-line"></div><div class="hero-grid-line"></div>
+      <div class="hero-grid-line"></div><div class="hero-grid-line"></div>
+      <div class="hero-grid-line"></div><div class="hero-grid-line"></div>
+      <div class="hero-grid-line"></div><div class="hero-grid-line"></div>
+      <div class="hero-grid-line"></div><div class="hero-grid-line"></div>
+    </div>
+    <div class="hero-bg-word">Health</div>
+    <div class="hero-counter">Hyderabad, India &nbsp;/&nbsp; Est. 2023</div>
+    <div class="hero-eyebrow">India's Trusted Medical Supplier</div>
+    <h1 class="hero-title">
+      <span class="line"><span>Providing an</span></span>
+      <span class="line"><span>Exceptional</span></span>
+      <span class="line"><span><em>Experience.</em></span></span>
+    </h1>
+    <div class="hero-bottom">
+      <p class="hero-desc">
+        Compassionate care, state-of-the-art facilities, and a patient-centered approach —
+        delivering healthcare right to your doorstep. Available 24×7 for all your medical equipment needs.
+      </p>
+      <div class="hero-cta">
+        <button class="btn-cta"
+          onclick="document.getElementById('service').scrollIntoView({behavior:'smooth'})">
+          Explore Services
+        </button>
+        <span class="hero-phone">9666504422</span>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="sc-line"></div>
+      Scroll
+    </div>
+  </section>
+
+  <!-- MARQUEE TICKER -->
+  <div class="marquee-band">
+    <div class="marquee-inner">
+      <span>Laboratory Tests <em>·</em></span>
+      <span>Health Checks <em>·</em></span>
+      <span>Medical Equipment <em>·</em></span>
+      <span>24×7 Emergency <em>·</em></span>
+      <span>Home Service <em>·</em></span>
+      <span>Intensive Care <em>·</em></span>
+      <span>Kukatpally, Hyderabad <em>·</em></span>
+      <span>Laboratory Tests <em>·</em></span>
+      <span>Health Checks <em>·</em></span>
+      <span>Medical Equipment <em>·</em></span>
+      <span>24×7 Emergency <em>·</em></span>
+      <span>Home Service <em>·</em></span>
+      <span>Intensive Care <em>·</em></span>
+      <span>Kukatpally, Hyderabad <em>·</em></span>
+    </div>
+  </div>
+
+  <!-- INTRO / MISSION -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="intro-inner">
+        <div class="intro-side" data-rv>
+          <div class="intro-num">01</div>
+          <div class="s-label">Our Mission</div>
+        </div>
+        <div>
+          <p class="intro-quote" data-rv data-d="2">
+            One of India's largest medical equipment suppliers. We built our practice
+            around a single belief — <em>your health comes first.</em>
+          </p>
+          <p class="intro-body" data-rv data-d="3">
+            Our main goal is to arrange the majority of healthcare services with a single
+            point of contact — bringing quality medical care, equipment, and expertise
+            right to your doorstep. No transport hassles, no extra costs, no stress.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="service">
+    <div class="wrap">
+      <div class="svc-head">
+        <div>
+          <div class="s-label" data-rv>Our Offerings</div>
+          <h2 class="s-title" data-rv data-d="1">Our Special<br><em>Services</em></h2>
+        </div>
+        <div class="svc-head-right" data-rv data-d="2">
+          <p>Beyond simply providing medical care, our commitment lies in delivering
+             unparalleled service tailored to your unique needs.</p>
+        </div>
+      </div>
+      <div class="svc-list">
+        <div class="svc-row" data-rv>
+          <div class="svc-row-num">01</div>
+          <div class="svc-row-main">
+            <h3>Laboratory Test</h3>
+            <p>Accurate diagnostics, swift results. Top-notch laboratory testing with state-of-the-art equipment and expert staff at your service.</p>
+          </div>
+          <div class="svc-row-icon"><i class="ri-microscope-line"></i></div>
+        </div>
+        <div class="svc-row" data-rv data-d="1">
+          <div class="svc-row-num">02</div>
+          <div class="svc-row-main">
+            <h3>Health Check</h3>
+            <p>Thorough assessments and expert evaluations that help you stay proactive about your health — from routine checkups to comprehensive wellness scans.</p>
+          </div>
+          <div class="svc-row-icon"><i class="ri-mental-health-line"></i></div>
+        </div>
+        <div class="svc-row" data-rv data-d="2">
+          <div class="svc-row-num">03</div>
+          <div class="svc-row-main">
+            <h3>Medical Equipment</h3>
+            <p>High-quality, reliable medical equipment to meet diverse healthcare needs across Hyderabad and beyond.</p>
+          </div>
+          <div class="svc-row-icon"><i class="ri-hospital-line"></i></div>
+        </div>
+        <div class="svc-row" data-rv data-d="3">
+          <div class="svc-row-num">04</div>
+          <div class="svc-row-main">
+            <h3>Intensive Care</h3>
+            <p>ICU-grade equipment and support ensures critical care reaches you when and where you need it most — including emergency home visits.</p>
+          </div>
+          <div class="svc-row-icon"><i class="ri-hand-heart-line"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUMBERS STRIP -->
+  <section id="numbers">
+    <div class="nums-grid">
+      <div class="num-cell" data-rz>
+        <div class="num-val">24<em>×</em>7</div>
+        <div class="num-label">Emergency Support</div>
+      </div>
+      <div class="num-cell" data-rz data-d="1">
+        <div class="num-val"><em>#</em>1</div>
+        <div class="num-label">Medical Supplier</div>
+      </div>
+      <div class="num-cell" data-rz data-d="2">
+        <div class="num-val">500<em>+</em></div>
+        <div class="num-label">Patients Served</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="about-inner">
+        <div class="about-visual" data-rz>
+          <div class="about-type-art">
+            <div class="art-word w1">Care</div>
+            <div class="art-word w2">Health</div>
+            <div class="art-word w3">Life</div>
+          </div>
+          <div class="art-center">
+            <div class="art-big">&#9829;</div>
+            <div class="art-sub">Poorna Healthcare</div>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="s-label" data-rv>Who We Are</div>
+          <h2 class="s-title" data-rv data-d="1">About <em>Us</em></h2>
+          <p data-rv data-d="2">One of India's Largest Medical Equipment Suppliers. Our main goal is to arrange the majority of services with a single point of contact — making healthcare accessible for everyone.</p>
+          <p data-rv data-d="2">Discover practical health tips and lifestyle advice to optimize your physical and mental well-being. We believe that small changes lead to significant improvements in your quality of life.</p>
+          <div class="about-feats">
+            <div class="a-feat" data-rv data-d="3">
+              <i class="a-feat-icon ri-timer-flash-line"></i>
+              <div>
+                <h4>24×7 Service</h4>
+                <p>Round-the-clock services in emergency cases so you're never left without support.</p>
+              </div>
+            </div>
+            <div class="a-feat" data-rv data-d="4">
+              <i class="a-feat-icon ri-shield-check-line"></i>
+              <div>
+                <h4>Reliable &amp; Best-in-Class</h4>
+                <p>High-quality medical equipment backed by trusted brands across India.</p>
+              </div>
+            </div>
+            <div class="a-feat" data-rv data-d="5">
+              <i class="a-feat-icon ri-home-heart-line"></i>
+              <div>
+                <h4>Home Service</h4>
+                <p>Expert medical care right at your home — no stress of transport or extra costs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section id="why">
+    <div class="wrap">
+      <div class="why-inner">
+        <div class="why-content">
+          <div class="s-label" data-rv>Our Advantage</div>
+          <h2 class="s-title" data-rv data-d="1">Why Poorna<br><em>HealthCare?</em></h2>
+          <p data-rv data-d="2">We bring the healthcare services you need, the convenience you want, and the standards you deserve — right to your doorstep. Conveniently located at Kukatpally, Hyderabad.</p>
+          <div class="why-feats" data-rv data-d="3">
+            <div class="w-feat">
+              <i class="ri-timer-flash-line"></i>
+              <h4>24×7 Emergency</h4>
+              <p>Round-the-clock support for all emergency cases without delay.</p>
+            </div>
+            <div class="w-feat">
+              <i class="ri-user-heart-line"></i>
+              <h4>Polite Staff</h4>
+              <p>Extremely polite and helpful team committed to your comfort.</p>
+            </div>
+            <div class="w-feat">
+              <i class="ri-home-heart-line"></i>
+              <h4>Home Service</h4>
+              <p>Expert medical care at your home — no transport hassles.</p>
+            </div>
+            <div class="w-feat">
+              <i class="ri-hand-heart-line"></i>
+              <h4>Intensive Care</h4>
+              <p>Advanced ICU equipment staffed by a team of professionals.</p>
+            </div>
+          </div>
+        </div>
+        <div class="why-visual" data-rf>
+          <div class="ring-art">
+            <div class="ring r1"></div>
+            <div class="ring r2"></div>
+            <div class="ring r3"></div>
+            <div class="ring-center"><i class="ri-heart-pulse-line"></i></div>
+            <div class="ring-orbit"><div class="ring-orbit-dot"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATEMENT -->
+  <section id="statement">
+    <div class="statement-inner">
+      <div class="statement-word">Health</div>
+      <div class="statement-text" data-rv>
+        Setting new standards<br>for healthcare <em>in Hyderabad.</em>
+      </div>
+      <p class="statement-sub" data-rv data-d="2">For us, care isn't a service — it's a commitment.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-inner">
+        <div class="contact-lhs">
+          <div class="s-label" data-rv>Get In Touch</div>
+          <h2 class="s-title" data-rv data-d="1">Let's Talk About<br><em>Your Health.</em></h2>
+          <p data-rv data-d="2">Reach out anytime — walk in, call, or email. Our team will respond promptly. We're always here for you.</p>
+        </div>
+        <div class="c-items" data-rv data-d="2">
+          <div class="c-item">
+            <i class="ri-map-pin-2-fill"></i>
+            <span>H.No.4-6-137/47/1A/1, Ground Floor, Shop No.1&amp;2,<br>Sai Nagar, Allwyn Colony, Kukatpally – 500072</span>
+          </div>
+          <div class="c-item">
+            <i class="ri-mail-fill"></i>
+            <span>poornahealthcareneeds@gmail.com</span>
+          </div>
+          <div class="c-item">
+            <i class="ri-phone-fill"></i>
+            <span>9666504422</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo">Poorna Health<em>Care Needs</em></span>
+        <p>Honored to be part of your healthcare journey. Committed to delivering compassionate, personalized, top-notch care every step of the way. Trust us with your health.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li>Home</li><br>
+          <li>About Us</li><br>
+          <li>Services</li><br>
+          <li>Why Us</li><br>
+          <li>Terms &amp; Conditions</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li>Laboratory Test</li><br>
+          <li>Health Check</li><br>
+          <li>Medical Equipment</li><br>
+          <li>Intensive Care</li><br>
+          <li>Home Visits</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <p>&copy; 2024 Poorna HealthCare Needs. All rights reserved.</p>
+      <div class="footer-socials">
+        <div class="soc"><i class="ri-instagram-line"></i></div>
+        <div class="soc"><i class="ri-facebook-fill"></i></div>
+        <div class="soc"><i class="ri-whatsapp-line"></i></div>
+        <div class="soc"><i class="ri-twitter-fill"></i></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript — loaded last so DOM is ready -->
+  <script src="main.js"></script>
+
+</body>
+</html>
